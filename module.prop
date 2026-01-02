@@ -1,0 +1,6 @@
+id=mlbs-zygisk
+name=MLBS Zygisk Port
+version=v1.0
+versionCode=1
+author=Gemini
+description=A Zygisk port of the MLBS mod.
